@@ -1,0 +1,9 @@
+{
+  "name": "victorypos-workspace",
+  "private": true,
+  "scripts": {
+    "frontend:dev": "npm --prefix frontend run dev",
+    "backend:dev": "npm --prefix backend run dev",
+    "frontend:build": "npm --prefix frontend run build"
+  }
+}
